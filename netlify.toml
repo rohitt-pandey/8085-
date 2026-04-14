@@ -1,0 +1,14 @@
+[build]
+  # This tells Netlify to go into the client folder first
+  base = "client"
+  
+  # This is the folder Vite creates after building
+  publish = "dist"
+  
+  # The command to compile your React code
+  command = "npm run build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
